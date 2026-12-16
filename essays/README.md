@@ -1,6 +1,6 @@
 # Essays
 
-Last Updated: 2026-11-18
+Last Updated: 2026-12-16
 
 Essays are grouped by writing or publishing month. File names use readable English slugs instead of internal draft names such as `blog.1`.
 
@@ -88,3 +88,7 @@ Historical essays may rely on the site's compatibility heuristics.
 ## 202611
 
 - [lifelog-timestamped-notes-ai-review.md](202611/lifelog-timestamped-notes-ai-review.md) — 为了算清组间休息，我让 AI 写了个 App
+
+## 202612
+
+- [the-transparency-paradox.md](202612/the-transparency-paradox.md) — 那些因为会被记住，所以从未发生的事
